@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+build/
+*.egg-info/
+.signing/
+*.der
+*.pem
+*.apk.idsig
+project.private.config.json
+xcuserdata/
+DerivedData/

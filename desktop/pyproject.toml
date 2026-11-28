@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "study-programs-pomodoro"
+version = "2.0.0"
+description = "A four-language desktop Pomodoro timer for studying"
+requires-python = ">=3.10"
+
+[project.gui-scripts]
+study-pomodoro = "pomodoro.ui:main"
+
+[tool.setuptools.package-data]
+pomodoro = ["strings.json"]

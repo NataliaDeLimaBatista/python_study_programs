@@ -1,0 +1,77 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        100000000000000000000001 = {isa = PBXBuildFile; fileRef = 100000000000000000000003; };
+        100000000000000000000002 = {isa = PBXBuildFile; fileRef = 100000000000000000000004; };
+        100000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroApp.swift; sourceTree = "<group>"; };
+        100000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = folder; path = Assets; sourceTree = "<group>"; };
+        100000000000000000000005 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Pomodoro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        100000000000000000000006 = {isa = PBXGroup; children = (100000000000000000000003, 100000000000000000000004, 100000000000000000000007); sourceTree = "<group>"; };
+        100000000000000000000007 = {isa = PBXGroup; name = Products; children = (100000000000000000000005); sourceTree = "<group>"; };
+        100000000000000000000008 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000001); runOnlyForDeploymentPostprocessing = 0; };
+        100000000000000000000009 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000002); runOnlyForDeploymentPostprocessing = 0; };
+        10000000000000000000000A = {
+            isa = PBXNativeTarget;
+            name = Pomodoro;
+            productName = Pomodoro;
+            productType = "com.apple.product-type.application";
+            productReference = 100000000000000000000005;
+            buildConfigurationList = 10000000000000000000000C;
+            buildPhases = (100000000000000000000008, 100000000000000000000009);
+            buildRules = ();
+            dependencies = ();
+        };
+        10000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (10000000000000000000000D, 10000000000000000000000E); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        10000000000000000000000C = {isa = XCConfigurationList; buildConfigurations = (10000000000000000000000F, 100000000000000000000010); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        10000000000000000000000D = {isa = XCBuildConfiguration; name = Debug; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.4; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; };
+        10000000000000000000000E = {isa = XCBuildConfiguration; name = Release; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.4; SWIFT_VERSION = 5.0; }; };
+        10000000000000000000000F = {
+            isa = XCBuildConfiguration;
+            name = Debug;
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                PRODUCT_BUNDLE_IDENTIFIER = org.pystudyprograms.pomodoro;
+                PRODUCT_NAME = Pomodoro;
+                MARKETING_VERSION = 2.0;
+                CURRENT_PROJECT_VERSION = 2;
+                TARGETED_DEVICE_FAMILY = "1,2";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+            };
+        };
+        100000000000000000000010 = {
+            isa = XCBuildConfiguration;
+            name = Release;
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                PRODUCT_BUNDLE_IDENTIFIER = org.pystudyprograms.pomodoro;
+                PRODUCT_NAME = Pomodoro;
+                MARKETING_VERSION = 2.0;
+                CURRENT_PROJECT_VERSION = 2;
+                TARGETED_DEVICE_FAMILY = "1,2";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+            };
+        };
+        100000000000000000000011 = {
+            isa = PBXProject;
+            buildConfigurationList = 10000000000000000000000B;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            knownRegions = (en, Base);
+            mainGroup = 100000000000000000000006;
+            productRefGroup = 100000000000000000000007;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (10000000000000000000000A);
+        };
+    };
+    rootObject = 100000000000000000000011;
+}

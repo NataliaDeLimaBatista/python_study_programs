@@ -1,0 +1,38 @@
+<view class="shell">
+  <picker range="{{languageNames}}" value="{{languageIndex}}" bindchange="changeLanguage">
+    <view class="picker">{{words.language}} · {{languageNames[languageIndex]}} ▾</view>
+  </picker>
+  <view class="panel">
+    <view class="status">
+      <text wx:if="{{mode === 'timer'}}">{{cycle}}</text>
+      <text class="muted">{{local}}</text>
+    </view>
+    <block wx:if="{{mode === 'timer'}}">
+      <view class="clock {{isBreak ? 'rest' : ''}}">
+        <text class="phase">{{phase}}</text>
+        <text class="countdown" aria-label="{{words.remaining}} {{clock}}">{{clock}}</text>
+        <text class="muted">{{detail}}</text>
+      </view>
+      <view class="blocks">
+        <view wx:for="{{markers}}" wx:key="*this" class="mark {{item < blocksDone ? 'done' : ''}}" />
+      </view>
+      <view class="actions">
+        <button class="secondary" bindtap="restart">{{words.restart}}</button>
+        <button class="{{isBreak ? 'rest' : ''}}" bindtap="toggle">{{toggle}}</button>
+      </view>
+      <text class="total">{{total}}</text>
+    </block>
+    <block wx:else>
+      <view class="report">
+        <text class="heading">{{report}}</text>
+        <text>{{total}}</text>
+        <text class="muted">{{reportTime}}</text>
+      </view>
+      <view wx:if="{{mode === 'decision'}}" class="actions">
+        <button class="secondary" bindtap="finish">{{words.finish}}</button>
+        <button class="rest" bindtap="next">{{next}}</button>
+      </view>
+      <button wx:else class="secondary" bindtap="newSession">{{words.new}}</button>
+    </block>
+  </view>
+</view>

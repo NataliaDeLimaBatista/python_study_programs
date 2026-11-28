@@ -1,0 +1,10 @@
+{
+  "pages": ["pages/timer/index"],
+  "window": {
+    "navigationBarTitleText": "Pomodoro",
+    "navigationBarBackgroundColor": "#191819",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#191819"
+  },
+  "style": "v2"
+}
