@@ -1,4 +1,15 @@
+[English](README.md) | [🇧🇷 Português (Brasil)](README.pt-BR.md)
+
+![Natália · BR → Shanghai](signal.svg)
+
 # Python Study Programs
+
+Test a state transition with a simulated clock.
+
+Beginner · Python 3.10+ for the exercise.
+
+**[Try the exercise and check the worked answer](exercise.md)**
+
 
 A Pomodoro timer for studying in US English, Brazilian Portuguese, French (France), and Simplified Chinese. Pick a language in the app. The timer runs locally, and saves your current session on the device when storage is available.
 
@@ -103,3 +114,10 @@ From the repository root:
 PYTHONPATH=desktop python3 -m unittest discover -s tests
 node --test tests/timer.test.js
 ```
+
+
+## Contribute
+
+Open a pull request with both languages, the original source and a test case. Remove personal data from examples.
+
+[Next · ai-foundations](https://github.com/NataliaDeLimaBatista/ai-foundations/blob/main/README.md)
